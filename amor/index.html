@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+
+    <audio id="background-music" autoplay loop>
+        <source src="Amor Infinito (feat. Flavia Laos) (1).mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <div class="heart-container"></div>
+
+    <div class="container" id="main-container">
+        <h1>Un mensaje para ti</h1>
+        <button id="main-button" class="animate__animated animate__pulse">Haz clic aquí, mi amor ❤️</button>
+    </div>
+
+    <div class="container hidden" id="love-message-container">
+        <h2 id="love-message"></h2>
+        <div class="image-gallery">
+            <div class="image-box" id="image1">
+                <img src="1.jpeg" alt="Foto de mi amor 1">
+            </div>
+            <div class="image-box" id="image2">
+                <img src="2.jpeg" alt="Foto de mi amor 2">
+            </div>
+            <div class="image-box" id="image3">
+                <img src="33.jpeg" alt="Foto de mi amor 3">
+            </div>
+        </div>
+        <button id="back-button">Volver</button>
+    </div>
+
+    <div class="overlay hidden" id="image-overlay">
+        <span class="close-overlay">&times;</span>
+        <div class="overlay-content">
+            <img id="overlay-image" src="" alt="Imagen ampliada">
+            <p id="overlay-text"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
